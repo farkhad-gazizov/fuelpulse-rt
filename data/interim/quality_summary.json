@@ -1,0 +1,25 @@
+{
+  "price_rows": 350,
+  "price_period_min": "2021-01-31",
+  "price_period_max": "2026-10-31",
+  "price_months": 70,
+  "price_fuel_types": [
+    "diesel",
+    "gasoline_ai92",
+    "gasoline_ai95",
+    "gasoline_ai98_plus",
+    "gasoline_total"
+  ],
+  "price_null_values": 0,
+  "price_duplicate_keys": 0,
+  "cpi_rows": 58,
+  "cpi_period_min": "2022-01-31",
+  "cpi_period_max": "2026-10-31",
+  "cpi_months": 58,
+  "cpi_null_values": 0,
+  "cpi_duplicate_keys": 0,
+  "monthly_pdf_checks": 0,
+  "monthly_pdf_exact_matches": 0,
+  "weekly_monthly_checks": 32,
+  "weekly_monthly_exact_matches": 14
+}

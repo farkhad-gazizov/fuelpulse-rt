@@ -1,0 +1,165 @@
+{
+    "run_id": "20261031T225306_742786+0300",
+    "forecast_created_at": "2026-10-31T22:53:06.586828+03:00",
+    "forecast_saved_at": "2026-10-31T22:53:06.742786+03:00",
+    "forecast_month": "2026-10-31",
+    "forecast_status": "Перспективный",
+    "history_start": "2021-01-31",
+    "history_end": "2026-09-30",
+    "model_id": "7d40f4728afead769b9ec84fa17512ca92a2b960f5f74b56a940ee45f8f89ff0",
+    "data_id": "2ddc0b1ab24d8dfcb9b30268bcff08ae64f6868883c3df0c94d944597f3333b0",
+    "model_file": "..\\models\\fuelpulse_ridge.joblib",
+    "data_file": "..\\data\\processed\\fuelpulse_modeling_base.csv",
+    "model_metadata": {
+        "model": "Ridge-регрессия",
+        "alpha": 0.1,
+        "configuration": "base + regional_prices + currency_cny",
+        "target_column": "price_rub_liter",
+        "forecast_horizon_months": 1,
+        "numeric_columns": [
+            "price_lag_1",
+            "price_lag_7",
+            "price_lag_9",
+            "price_lag_12",
+            "price_change_mom_pct_lag_1",
+            "price_change_mom_pct_lag_7",
+            "price_change_mom_pct_lag_9",
+            "price_change_mom_pct_lag_12",
+            "price_rolling_mean_3",
+            "price_rolling_mean_6",
+            "price_change_rolling_std_3",
+            "price_change_rolling_std_6",
+            "price_ru_change_mom_pct_lag_1",
+            "price_pfo_change_mom_pct_lag_1",
+            "cny_rub_change_mom_pct_lag_1"
+        ],
+        "categorical_columns": [
+            "fuel_type",
+            "month"
+        ],
+        "feature_columns": [
+            "price_lag_1",
+            "price_lag_7",
+            "price_lag_9",
+            "price_lag_12",
+            "price_change_mom_pct_lag_1",
+            "price_change_mom_pct_lag_7",
+            "price_change_mom_pct_lag_9",
+            "price_change_mom_pct_lag_12",
+            "price_rolling_mean_3",
+            "price_rolling_mean_6",
+            "price_change_rolling_std_3",
+            "price_change_rolling_std_6",
+            "price_ru_change_mom_pct_lag_1",
+            "price_pfo_change_mom_pct_lag_1",
+            "cny_rub_change_mom_pct_lag_1",
+            "fuel_type",
+            "month"
+        ],
+        "train_start": "2022-02-28",
+        "train_end": "2026-08-31",
+        "train_observations": 220,
+        "initial_train_months": 24,
+        "validation_fold_count": 31,
+        "evaluation": "expanding_window_validation_used_for_selection",
+        "library_versions": {
+            "scikit-learn": "1.9.1",
+            "pandas": "3.0.6",
+            "numpy": "2.5.3",
+            "joblib": "1.6.0"
+        }
+    },
+    "feature_rules": {
+        "price_lag_1": {
+            "source": "price_rub_liter",
+            "operation": "lag",
+            "shift": 1
+        },
+        "price_lag_7": {
+            "source": "price_rub_liter",
+            "operation": "lag",
+            "shift": 7
+        },
+        "price_lag_9": {
+            "source": "price_rub_liter",
+            "operation": "lag",
+            "shift": 9
+        },
+        "price_lag_12": {
+            "source": "price_rub_liter",
+            "operation": "lag",
+            "shift": 12
+        },
+        "price_change_mom_pct_lag_1": {
+            "source": "price_change_mom_pct",
+            "operation": "lag",
+            "shift": 1
+        },
+        "price_change_mom_pct_lag_7": {
+            "source": "price_change_mom_pct",
+            "operation": "lag",
+            "shift": 7
+        },
+        "price_change_mom_pct_lag_9": {
+            "source": "price_change_mom_pct",
+            "operation": "lag",
+            "shift": 9
+        },
+        "price_change_mom_pct_lag_12": {
+            "source": "price_change_mom_pct",
+            "operation": "lag",
+            "shift": 12
+        },
+        "price_ru_change_mom_pct_lag_1": {
+            "source": "price_ru_change_mom_pct",
+            "operation": "lag",
+            "shift": 1
+        },
+        "price_pfo_change_mom_pct_lag_1": {
+            "source": "price_pfo_change_mom_pct",
+            "operation": "lag",
+            "shift": 1
+        },
+        "cny_rub_change_mom_pct_lag_1": {
+            "source": "cny_rub_change_mom_pct",
+            "operation": "lag",
+            "shift": 1
+        },
+        "price_rolling_mean_3": {
+            "source": "price_rub_liter",
+            "operation": "rolling",
+            "shift": 1,
+            "window": 3,
+            "statistic": "mean"
+        },
+        "price_change_rolling_std_3": {
+            "source": "price_change_mom_pct",
+            "operation": "rolling",
+            "shift": 1,
+            "window": 3,
+            "statistic": "std"
+        },
+        "price_rolling_mean_6": {
+            "source": "price_rub_liter",
+            "operation": "rolling",
+            "shift": 1,
+            "window": 6,
+            "statistic": "mean"
+        },
+        "price_change_rolling_std_6": {
+            "source": "price_change_mom_pct",
+            "operation": "rolling",
+            "shift": 1,
+            "window": 6,
+            "statistic": "std"
+        },
+        "month": {
+            "source": "period",
+            "operation": "month"
+        },
+        "fuel_type": {
+            "source": "fuel_type",
+            "operation": "copy"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+﻿file_name,document_type,period_start,period_end,sheet_count,tatarstan_present,extracted_rows,layout_type,notes
+Potreb_cen_2021(1).xlsx,average_consumer_prices,2021-01-31,2021-12-31,13,True,60,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+sred_potreb_cen_10-2026.xlsx,average_consumer_prices,2026-01-31,2026-10-31,11,True,50,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+sred_potreb_cen_2022.xlsx,average_consumer_prices,2022-01-31,2022-12-31,13,True,60,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+sred_potreb_cen_2023.xlsx,average_consumer_prices,2023-01-31,2023-12-31,13,True,60,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+sred_potreb_cen_2024.xlsx,average_consumer_prices,2024-01-31,2024-12-31,13,True,60,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+sred_potreb_cen_2025.xlsx,average_consumer_prices,2025-01-31,2025-12-31,13,True,60,rosstat_prices_xlsx,Цены на конец месяца; извлечение по стабильным кодам товаров.
+ipc_RF_fo_sub_10-2026.xlsx,consumer_price_indices,2022-01-31,2026-10-31,59,True,58,rosstat_cpi_xlsx,Индексы в процентах к предыдущему месяцу.

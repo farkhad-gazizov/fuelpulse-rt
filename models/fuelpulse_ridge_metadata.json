@@ -1,0 +1,59 @@
+{
+    "model": "Ridge-регрессия",
+    "alpha": 0.1,
+    "configuration": "base + regional_prices + currency_cny",
+    "target_column": "price_rub_liter",
+    "forecast_horizon_months": 1,
+    "numeric_columns": [
+        "price_lag_1",
+        "price_lag_7",
+        "price_lag_9",
+        "price_lag_12",
+        "price_change_mom_pct_lag_1",
+        "price_change_mom_pct_lag_7",
+        "price_change_mom_pct_lag_9",
+        "price_change_mom_pct_lag_12",
+        "price_rolling_mean_3",
+        "price_rolling_mean_6",
+        "price_change_rolling_std_3",
+        "price_change_rolling_std_6",
+        "price_ru_change_mom_pct_lag_1",
+        "price_pfo_change_mom_pct_lag_1",
+        "cny_rub_change_mom_pct_lag_1"
+    ],
+    "categorical_columns": [
+        "fuel_type",
+        "month"
+    ],
+    "feature_columns": [
+        "price_lag_1",
+        "price_lag_7",
+        "price_lag_9",
+        "price_lag_12",
+        "price_change_mom_pct_lag_1",
+        "price_change_mom_pct_lag_7",
+        "price_change_mom_pct_lag_9",
+        "price_change_mom_pct_lag_12",
+        "price_rolling_mean_3",
+        "price_rolling_mean_6",
+        "price_change_rolling_std_3",
+        "price_change_rolling_std_6",
+        "price_ru_change_mom_pct_lag_1",
+        "price_pfo_change_mom_pct_lag_1",
+        "cny_rub_change_mom_pct_lag_1",
+        "fuel_type",
+        "month"
+    ],
+    "train_start": "2022-02-28",
+    "train_end": "2026-08-31",
+    "train_observations": 220,
+    "initial_train_months": 24,
+    "validation_fold_count": 31,
+    "evaluation": "expanding_window_validation_used_for_selection",
+    "library_versions": {
+        "scikit-learn": "1.9.1",
+        "pandas": "3.0.6",
+        "numpy": "2.5.3",
+        "joblib": "1.6.0"
+    }
+}

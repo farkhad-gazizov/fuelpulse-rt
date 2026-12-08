@@ -1,0 +1,2 @@
+﻿alpha,mae,rmse,configuration,mae_improvement_vs_base_pct,mae_improvement_vs_naive_pct
+0.1,0.669192615252,0.9690816239371806,base + regional_prices + currency_cny,7.668876034660611,18.893671888136044

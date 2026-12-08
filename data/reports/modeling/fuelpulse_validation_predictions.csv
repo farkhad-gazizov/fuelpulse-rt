@@ -1,0 +1,125 @@
+﻿period,fuel_type,fuel_name,actual_price,fold,predicted_price,configuration,alpha
+2024-02-29,diesel,Дизельное топливо,59.67,1,59.75663612130491,base + regional_prices + currency_cny,0.1
+2024-02-29,gasoline_ai92,Бензин АИ-92,49.28,1,49.32356126606216,base + regional_prices + currency_cny,0.1
+2024-02-29,gasoline_ai95,Бензин АИ-95,53.1,1,53.160018194939624,base + regional_prices + currency_cny,0.1
+2024-02-29,gasoline_ai98_plus,Бензин АИ-98 и выше,66.67,1,66.68337493680568,base + regional_prices + currency_cny,0.1
+2024-03-31,diesel,Дизельное топливо,59.82,2,59.64379797807968,base + regional_prices + currency_cny,0.1
+2024-03-31,gasoline_ai92,Бензин АИ-92,49.28,2,49.21587741546537,base + regional_prices + currency_cny,0.1
+2024-03-31,gasoline_ai95,Бензин АИ-95,53.22,2,53.102954873628754,base + regional_prices + currency_cny,0.1
+2024-03-31,gasoline_ai98_plus,Бензин АИ-98 и выше,66.67,2,66.6024315734704,base + regional_prices + currency_cny,0.1
+2024-04-30,diesel,Дизельное топливо,59.94,3,60.20898346589159,base + regional_prices + currency_cny,0.1
+2024-04-30,gasoline_ai92,Бензин АИ-92,49.56,3,49.28726887756124,base + regional_prices + currency_cny,0.1
+2024-04-30,gasoline_ai95,Бензин АИ-95,53.48,3,53.21572468570479,base + regional_prices + currency_cny,0.1
+2024-04-30,gasoline_ai98_plus,Бензин АИ-98 и выше,67.82,3,67.18199336551623,base + regional_prices + currency_cny,0.1
+2024-05-31,diesel,Дизельное топливо,60.12,4,60.458047372819884,base + regional_prices + currency_cny,0.1
+2024-05-31,gasoline_ai92,Бензин АИ-92,49.67,4,49.978062238335156,base + regional_prices + currency_cny,0.1
+2024-05-31,gasoline_ai95,Бензин АИ-95,53.63,4,54.01135866190304,base + regional_prices + currency_cny,0.1
+2024-05-31,gasoline_ai98_plus,Бензин АИ-98 и выше,68.36,4,68.39929575843357,base + regional_prices + currency_cny,0.1
+2024-06-30,diesel,Дизельное топливо,60.27,5,60.58854974631647,base + regional_prices + currency_cny,0.1
+2024-06-30,gasoline_ai92,Бензин АИ-92,49.69,5,50.08169425572812,base + regional_prices + currency_cny,0.1
+2024-06-30,gasoline_ai95,Бензин АИ-95,53.66,5,54.0714826315993,base + regional_prices + currency_cny,0.1
+2024-06-30,gasoline_ai98_plus,Бензин АИ-98 и выше,69.02,5,69.01837502077436,base + regional_prices + currency_cny,0.1
+2024-07-31,diesel,Дизельное топливо,61.16,6,60.88468308241969,base + regional_prices + currency_cny,0.1
+2024-07-31,gasoline_ai92,Бензин АИ-92,50.38,6,50.32981116842887,base + regional_prices + currency_cny,0.1
+2024-07-31,gasoline_ai95,Бензин АИ-95,54.63,6,54.27235709287014,base + regional_prices + currency_cny,0.1
+2024-07-31,gasoline_ai98_plus,Бензин АИ-98 и выше,72.21,6,69.6117148009859,base + regional_prices + currency_cny,0.1
+2024-08-31,diesel,Дизельное топливо,61.25,7,62.90058145233857,base + regional_prices + currency_cny,0.1
+2024-08-31,gasoline_ai92,Бензин АИ-92,51.06,7,52.20581801264743,base + regional_prices + currency_cny,0.1
+2024-08-31,gasoline_ai95,Бензин АИ-95,55.78,7,56.42276955549466,base + regional_prices + currency_cny,0.1
+2024-08-31,gasoline_ai98_plus,Бензин АИ-98 и выше,74.8,7,74.0286619728213,base + regional_prices + currency_cny,0.1
+2024-09-30,diesel,Дизельное топливо,62.07,8,61.80328902732118,base + regional_prices + currency_cny,0.1
+2024-09-30,gasoline_ai92,Бензин АИ-92,51.68,8,51.483670180814904,base + regional_prices + currency_cny,0.1
+2024-09-30,gasoline_ai95,Бензин АИ-95,56.5,8,56.276857998831446,base + regional_prices + currency_cny,0.1
+2024-09-30,gasoline_ai98_plus,Бензин АИ-98 и выше,76.6,8,75.94439946831191,base + regional_prices + currency_cny,0.1
+2024-10-31,diesel,Дизельное топливо,62.48,9,62.07730856790068,base + regional_prices + currency_cny,0.1
+2024-10-31,gasoline_ai92,Бензин АИ-92,51.9,9,51.287635037418525,base + regional_prices + currency_cny,0.1
+2024-10-31,gasoline_ai95,Бензин АИ-95,56.39,9,56.11975851303302,base + regional_prices + currency_cny,0.1
+2024-10-31,gasoline_ai98_plus,Бензин АИ-98 и выше,78.28,9,77.53210867673745,base + regional_prices + currency_cny,0.1
+2024-11-30,diesel,Дизельное топливо,63.47,10,63.08777205831011,base + regional_prices + currency_cny,0.1
+2024-11-30,gasoline_ai92,Бензин АИ-92,52.44,10,52.31004925882537,base + regional_prices + currency_cny,0.1
+2024-11-30,gasoline_ai95,Бензин АИ-95,56.6,10,56.84360139810253,base + regional_prices + currency_cny,0.1
+2024-11-30,gasoline_ai98_plus,Бензин АИ-98 и выше,78.62,10,79.49963429389204,base + regional_prices + currency_cny,0.1
+2024-12-31,diesel,Дизельное топливо,65.18,11,64.46659547844625,base + regional_prices + currency_cny,0.1
+2024-12-31,gasoline_ai92,Бензин АИ-92,52.86,11,52.84722737316908,base + regional_prices + currency_cny,0.1
+2024-12-31,gasoline_ai95,Бензин АИ-95,56.79,11,57.0411835570134,base + regional_prices + currency_cny,0.1
+2024-12-31,gasoline_ai98_plus,Бензин АИ-98 и выше,79.77,11,79.33289378989207,base + regional_prices + currency_cny,0.1
+2025-01-31,diesel,Дизельное топливо,65.31,12,65.78710193680361,base + regional_prices + currency_cny,0.1
+2025-01-31,gasoline_ai92,Бензин АИ-92,53.0,12,53.1618521059302,base + regional_prices + currency_cny,0.1
+2025-01-31,gasoline_ai95,Бензин АИ-95,56.9,12,57.0804799345521,base + regional_prices + currency_cny,0.1
+2025-01-31,gasoline_ai98_plus,Бензин АИ-98 и выше,80.64,12,80.5118599329237,base + regional_prices + currency_cny,0.1
+2025-02-28,diesel,Дизельное топливо,65.32,13,65.96239707773738,base + regional_prices + currency_cny,0.1
+2025-02-28,gasoline_ai92,Бензин АИ-92,52.95,13,53.39441061516238,base + regional_prices + currency_cny,0.1
+2025-02-28,gasoline_ai95,Бензин АИ-95,56.92,13,57.26061581775594,base + regional_prices + currency_cny,0.1
+2025-02-28,gasoline_ai98_plus,Бензин АИ-98 и выше,80.73,13,81.4432651644924,base + regional_prices + currency_cny,0.1
+2025-03-31,diesel,Дизельное топливо,64.92,14,65.75943077362824,base + regional_prices + currency_cny,0.1
+2025-03-31,gasoline_ai92,Бензин АИ-92,52.95,14,53.20827241141207,base + regional_prices + currency_cny,0.1
+2025-03-31,gasoline_ai95,Бензин АИ-95,56.98,14,57.15797217138048,base + regional_prices + currency_cny,0.1
+2025-03-31,gasoline_ai98_plus,Бензин АИ-98 и выше,80.89,14,81.32976627761326,base + regional_prices + currency_cny,0.1
+2025-04-30,diesel,Дизельное топливо,65.29,15,65.35097723969331,base + regional_prices + currency_cny,0.1
+2025-04-30,gasoline_ai92,Бензин АИ-92,53.57,15,53.08225138854405,base + regional_prices + currency_cny,0.1
+2025-04-30,gasoline_ai95,Бензин АИ-95,57.63,15,57.11850775955622,base + regional_prices + currency_cny,0.1
+2025-04-30,gasoline_ai98_plus,Бензин АИ-98 и выше,81.1,15,81.32015180087404,base + regional_prices + currency_cny,0.1
+2025-05-31,diesel,Дизельное топливо,65.35,16,66.13609363103683,base + regional_prices + currency_cny,0.1
+2025-05-31,gasoline_ai92,Бензин АИ-92,53.58,16,54.16770573948087,base + regional_prices + currency_cny,0.1
+2025-05-31,gasoline_ai95,Бензин АИ-95,57.63,16,58.158516863107046,base + regional_prices + currency_cny,0.1
+2025-05-31,gasoline_ai98_plus,Бензин АИ-98 и выше,81.14,16,82.05302185933023,base + regional_prices + currency_cny,0.1
+2025-06-30,diesel,Дизельное топливо,66.53,17,65.90020552896739,base + regional_prices + currency_cny,0.1
+2025-06-30,gasoline_ai92,Бензин АИ-92,54.86,17,53.90443190227266,base + regional_prices + currency_cny,0.1
+2025-06-30,gasoline_ai95,Бензин АИ-95,58.91,17,57.982844386367105,base + regional_prices + currency_cny,0.1
+2025-06-30,gasoline_ai98_plus,Бензин АИ-98 и выше,82.03,17,81.7433134197619,base + regional_prices + currency_cny,0.1
+2025-07-31,diesel,Дизельное топливо,66.72,18,67.33235440178242,base + regional_prices + currency_cny,0.1
+2025-07-31,gasoline_ai92,Бензин АИ-92,55.14,18,55.520268234714905,base + regional_prices + currency_cny,0.1
+2025-07-31,gasoline_ai95,Бензин АИ-95,59.18,18,59.62421783781851,base + regional_prices + currency_cny,0.1
+2025-07-31,gasoline_ai98_plus,Бензин АИ-98 и выше,82.1,18,83.20707638366679,base + regional_prices + currency_cny,0.1
+2025-08-31,diesel,Дизельное топливо,66.81,19,67.4244170167064,base + regional_prices + currency_cny,0.1
+2025-08-31,gasoline_ai92,Бензин АИ-92,55.66,19,56.069225681564575,base + regional_prices + currency_cny,0.1
+2025-08-31,gasoline_ai95,Бензин АИ-95,59.91,19,60.13223717394218,base + regional_prices + currency_cny,0.1
+2025-08-31,gasoline_ai98_plus,Бензин АИ-98 и выше,82.18,19,83.24883420050665,base + regional_prices + currency_cny,0.1
+2025-09-30,diesel,Дизельное топливо,68.02,20,67.42704143645246,base + regional_prices + currency_cny,0.1
+2025-09-30,gasoline_ai92,Бензин АИ-92,57.58,20,56.55607143812618,base + regional_prices + currency_cny,0.1
+2025-09-30,gasoline_ai95,Бензин АИ-95,62.11,20,60.905011855308544,base + regional_prices + currency_cny,0.1
+2025-09-30,gasoline_ai98_plus,Бензин АИ-98 и выше,83.48,20,83.09343823841334,base + regional_prices + currency_cny,0.1
+2025-10-31,diesel,Дизельное топливо,69.79,21,68.55095144203167,base + regional_prices + currency_cny,0.1
+2025-10-31,gasoline_ai92,Бензин АИ-92,60.52,21,58.40076242756335,base + regional_prices + currency_cny,0.1
+2025-10-31,gasoline_ai95,Бензин АИ-95,63.94,21,62.73207412535475,base + regional_prices + currency_cny,0.1
+2025-10-31,gasoline_ai98_plus,Бензин АИ-98 и выше,85.55,21,84.0967326842085,base + regional_prices + currency_cny,0.1
+2025-11-30,diesel,Дизельное топливо,70.42,22,70.7240854704701,base + regional_prices + currency_cny,0.1
+2025-11-30,gasoline_ai92,Бензин АИ-92,59.7,22,60.91365086302802,base + regional_prices + currency_cny,0.1
+2025-11-30,gasoline_ai95,Бензин АИ-95,63.34,22,64.29558960040917,base + regional_prices + currency_cny,0.1
+2025-11-30,gasoline_ai98_plus,Бензин АИ-98 и выше,86.49,22,86.97290410788574,base + regional_prices + currency_cny,0.1
+2025-12-31,diesel,Дизельное топливо,72.17,23,71.0933002460206,base + regional_prices + currency_cny,0.1
+2025-12-31,gasoline_ai92,Бензин АИ-92,59.61,23,58.88462728751696,base + regional_prices + currency_cny,0.1
+2025-12-31,gasoline_ai95,Бензин АИ-95,63.28,23,62.83015740119677,base + regional_prices + currency_cny,0.1
+2025-12-31,gasoline_ai98_plus,Бензин АИ-98 и выше,86.64,23,87.11769117226044,base + regional_prices + currency_cny,0.1
+2026-01-31,diesel,Дизельное топливо,73.35,24,72.19574514928854,base + regional_prices + currency_cny,0.1
+2026-01-31,gasoline_ai92,Бензин АИ-92,60.62,24,60.171477083536566,base + regional_prices + currency_cny,0.1
+2026-01-31,gasoline_ai95,Бензин АИ-95,64.33,24,63.60424967641093,base + regional_prices + currency_cny,0.1
+2026-01-31,gasoline_ai98_plus,Бензин АИ-98 и выше,88.34,24,87.75225965432517,base + regional_prices + currency_cny,0.1
+2026-02-28,diesel,Дизельное топливо,73.41,25,73.66273968825007,base + regional_prices + currency_cny,0.1
+2026-02-28,gasoline_ai92,Бензин АИ-92,60.77,25,61.01206439289742,base + regional_prices + currency_cny,0.1
+2026-02-28,gasoline_ai95,Бензин АИ-95,64.52,25,64.8032575280795,base + regional_prices + currency_cny,0.1
+2026-02-28,gasoline_ai98_plus,Бензин АИ-98 и выше,88.88,25,89.60584637968785,base + regional_prices + currency_cny,0.1
+2026-03-31,diesel,Дизельное топливо,72.6,26,73.95652142550446,base + regional_prices + currency_cny,0.1
+2026-03-31,gasoline_ai92,Бензин АИ-92,61.82,26,60.99937675987189,base + regional_prices + currency_cny,0.1
+2026-03-31,gasoline_ai95,Бензин АИ-95,65.52,26,64.87359201006076,base + regional_prices + currency_cny,0.1
+2026-03-31,gasoline_ai98_plus,Бензин АИ-98 и выше,89.63,26,90.01349160667002,base + regional_prices + currency_cny,0.1
+2026-04-30,diesel,Дизельное топливо,73.18,27,74.02780375582319,base + regional_prices + currency_cny,0.1
+2026-04-30,gasoline_ai92,Бензин АИ-92,62.46,27,62.682378871815025,base + regional_prices + currency_cny,0.1
+2026-04-30,gasoline_ai95,Бензин АИ-95,66.36,27,66.38884158817909,base + regional_prices + currency_cny,0.1
+2026-04-30,gasoline_ai98_plus,Бензин АИ-98 и выше,89.86,27,91.07819602930377,base + regional_prices + currency_cny,0.1
+2026-05-31,diesel,Дизельное топливо,74.24,28,73.7024753153859,base + regional_prices + currency_cny,0.1
+2026-05-31,gasoline_ai92,Бензин АИ-92,62.56,28,62.64939988588528,base + regional_prices + currency_cny,0.1
+2026-05-31,gasoline_ai95,Бензин АИ-95,66.36,28,66.36517745376372,base + regional_prices + currency_cny,0.1
+2026-05-31,gasoline_ai98_plus,Бензин АИ-98 и выше,91.04,28,90.67270704697006,base + regional_prices + currency_cny,0.1
+2026-06-30,diesel,Дизельное топливо,79.41,29,75.46601008996882,base + regional_prices + currency_cny,0.1
+2026-06-30,gasoline_ai92,Бензин АИ-92,65.87,29,62.902512050052394,base + regional_prices + currency_cny,0.1
+2026-06-30,gasoline_ai95,Бензин АИ-95,71.45,29,66.93486906065864,base + regional_prices + currency_cny,0.1
+2026-06-30,gasoline_ai98_plus,Бензин АИ-98 и выше,93.6,29,92.2290652485333,base + regional_prices + currency_cny,0.1
+2026-07-31,diesel,Дизельное топливо,80.56,30,82.45043631445202,base + regional_prices + currency_cny,0.1
+2026-07-31,gasoline_ai92,Бензин АИ-92,69.41,30,70.28608931039614,base + regional_prices + currency_cny,0.1
+2026-07-31,gasoline_ai95,Бензин АИ-95,73.98,30,75.10171981032035,base + regional_prices + currency_cny,0.1
+2026-07-31,gasoline_ai98_plus,Бензин АИ-98 и выше,98.76,30,96.36845597992593,base + regional_prices + currency_cny,0.1
+2026-08-31,diesel,Дизельное топливо,80.81,31,79.28610658835117,base + regional_prices + currency_cny,0.1
+2026-08-31,gasoline_ai92,Бензин АИ-92,68.11,31,68.56225999025303,base + regional_prices + currency_cny,0.1
+2026-08-31,gasoline_ai95,Бензин АИ-95,73.81,31,73.89255342235128,base + regional_prices + currency_cny,0.1
+2026-08-31,gasoline_ai98_plus,Бензин АИ-98 и выше,98.07,31,99.3195723039064,base + regional_prices + currency_cny,0.1
